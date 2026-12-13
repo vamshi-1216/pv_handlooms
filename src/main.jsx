@@ -1,0 +1,10 @@
+import {createRoot} from 'react-dom/client'
+import {BrowserRouter} from 'react-router-dom'
+import {MotionConfig} from 'framer-motion'
+import 'swiper/css'
+import 'swiper/css/navigation'
+import 'swiper/css/pagination'
+import './styles/site.css'
+import './styles/store.css'
+import App from './App'
+createRoot(document.getElementById('root')).render(<BrowserRouter><MotionConfig reducedMotion="user"><App/></MotionConfig></BrowserRouter>)

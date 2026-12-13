@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@theme {
+ --color-royal:#651D32;--color-deep:#421321;--color-gold:#B89A5E;--color-champagne:#D8C49B;
+ --color-ivory:#FAF6EE;--color-sand:#E6D7C3;--color-ink:#252321;--color-muted:#786F68;--color-line:#E5DDD2;
+ --font-sans:Jost,Arial,sans-serif;--font-display:"Cormorant Garamond",Georgia,serif;
+}
+:root{--wine:var(--color-royal);--paper:var(--color-ivory);--gold:var(--color-gold);--edge:1px solid var(--color-line);--serif:var(--font-display);--swiper-theme-color:var(--wine);--swiper-navigation-size:18px}
+body{background:#fffcf7;color:var(--color-ink);font:16px/1.55 var(--font-sans);overflow-wrap:anywhere}
+body:has(dialog[open]){overflow:hidden}
+main{min-height:55vh}
+h1,h2,h3{font:500 clamp(36px,4vw,66px)/1.06 var(--serif);color:var(--wine);text-wrap:balance}
+h2{font-size:clamp(34px,3.35vw,58px)}
+h3{font-size:clamp(24px,2vw,36px)}
+h4{font:600 clamp(19px,1.5vw,26px)/1.15 var(--serif);color:var(--color-deep);margin-top:15px}
+p{margin:.8em 0 1.3em}
+small,strong,.btn,.badge,.quick{font:500 12px/1.5 var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+button,a,summary,select{cursor:pointer;transition:color .25s,background-color .25s,transform .25s}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:disabled{cursor:default;opacity:.45}
+:focus-visible{outline:3px solid #bc8a39;outline-offset:3px}
+svg{stroke-width:1.5;flex-shrink:0}
+.wrap,.blockWrap{width:90%;max-width:1560px;margin:auto}
+.blockWrap{padding:clamp(35px,4vw,78px) 0}
+.blockWrap+.blockWrap{padding-top:20px}
+.heading{text-align:center;margin:0 0 clamp(24px,2.7vw,50px);display:flex;align-items:center;justify-content:center;gap:22px}
+.heading:before,.heading:after,.campaign small:before,.campaign small:after{content:'';height:12px;width:84px;background:linear-gradient(currentColor,currentColor) left center/85% 1px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='12'%3E%3Cpath d='M0 6 6 2 12 6 6 10Z' fill='%23B89A5E'/%3E%3C/svg%3E") right center no-repeat;color:var(--gold)}
+.heading:after,.campaign small:after{transform:rotate(180deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 28px;background:var(--wine);color:white;min-height:50px;text-align:center}
+.btn:hover{background:var(--color-deep)}
+.btn svg{transition:transform .3s}.btn:hover svg{transform:translateX(5px)}
+.row,.mast,.mast>div,.logo,.mainNav,.mainNav>div,.assurances,.assurances>div{display:flex;align-items:center;justify-content:space-between}
+.mobile{display:none}
+.announcement{text-align:center;background:var(--wine);color:var(--paper);font-size:13px;letter-spacing:.065em;padding:7px 0}
+.announcement span{display:block;animation:appear .6s}
+header{background:#fffcf7;position:sticky;top:0;z-index:20;color:var(--color-deep);border-bottom:var(--edge)}
+.mast{height:80px;position:relative}
+.mast>div{gap:28px}
+.mast button,.mast>div a{position:relative;font-size:15px}
+.mast sup{position:absolute;top:-6px;right:-9px;background:var(--wine);color:white;font-size:10px;line-height:17px;text-align:center;width:17px;border-radius:50%}
+.logo{font:600 clamp(22px,2vw,34px) Cinzel,Georgia,serif;letter-spacing:.06em;gap:13px;color:var(--wine);justify-content:center;white-space:nowrap}
+.mast .logo{position:absolute;left:50%;transform:translateX(-50%)}
+.mainNav{justify-content:center;gap:clamp(20px,3vw,65px);border-top:var(--edge);font-size:15px;letter-spacing:.035em}
+.mainNav>div{height:47px;gap:5px}
+.mainNav .active,.mainNav>div:hover>a,.under,nav .active{text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--gold)}
+.mainNav [href="/sale"]{color:#a42a39}
+.mega{position:absolute;left:0;top:100%;width:100%;background:#fffcf7;box-shadow:0 16px 22px #36100c12;padding:32px 7%;display:grid;grid-template-columns:repeat(5,1fr);gap:25px;animation:appear .28s;border-top:var(--edge);max-height:70vh;overflow:auto}
+.mega.edits{grid-template-columns:repeat(7,1fr);padding-inline:4%}
+.mega a,.mobileGroups a,.foot a:not(.logo){display:block;margin-top:8px;font-size:15px}
+.mega a:hover,footer a:hover{color:var(--gold)}
+.mega .photo{max-width:210px;margin-bottom:10px}
+.swatch{display:inline-block;width:22px;height:22px;border-radius:100%;border:2px solid white;box-shadow:0 0 0 1px #ccbca9}
+.swatch:hover{transform:scale(1.15)}
+.mobileGroups{display:grid;grid-template-columns:1fr 1fr;gap:25px 12px;border-top:var(--edge);padding-top:20px}
+.photo{display:block;position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--color-sand)}
+.photo img{position:absolute;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center top}
+.photo.detail>span{scale:1.65;transform-origin:50% 76%}
+.hero{color:white;background:#371c12}
+.hero .swiper-slide{height:clamp(455px,41.7vw,900px);display:flex;align-items:center}
+.hero .photo,.banner .photo{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+.hero .swiper-slide-active img{animation:breathe 10s ease-out forwards}
+.campaign{position:relative;width:48%;margin-left:4.5%;text-align:center;text-shadow:0 1px 12px #23090033}
+.campaign small{display:flex;align-items:center;gap:14px;justify-content:center;color:#f0d9a8;letter-spacing:.23em}
+.campaign small:before,.campaign small:after{width:55px}
+.campaign h1{font-size:clamp(64px,6.5vw,144px);color:#fff9eb;line-height:.96;margin:1.4vw auto;letter-spacing:-.025em}
+.campaign em,.bridal em{color:#f4d89f}
+.campaign p{font-weight:300;letter-spacing:.025em;font-size:clamp(16px,1.32vw,28px);margin:14px auto 2vw;max-width:90%}
+.campaign .btn,.bridal .btn{background:#f8ead1;color:var(--color-deep);text-shadow:none}
+.campaign .btn:hover,.bridal .btn:hover{background:white}
+.swiper .swiper-button-prev,.swiper .swiper-button-next{width:42px;height:42px;border-radius:50%;background:#fffaf1e6;margin-top:-21px;color:var(--wine);padding:12px}
+.hero .swiper-button-prev,.hero .swiper-button-next{border:1px solid #fff9;background:#30181126;color:white;left:2.2%}
+.hero .swiper-button-next{left:auto;right:2.2%}
+.hero .swiper-pagination{bottom:4%!important}
+.hero .swiper-pagination-bullet{background:white;opacity:.55;margin:0 7px!important}
+.hero .swiper-pagination-bullet-active{outline:1px solid white;outline-offset:4px;opacity:1}
+.assurances{padding:25px 5%;background:var(--paper);border-bottom:var(--edge)}
+.assurances>div{width:25%;justify-content:center;gap:14px;border-right:1px solid #d7c5a7;font-size:clamp(14px,1.14vw,22px);color:var(--color-deep)}
+.assurances>div:last-child{border:0}
+.assurances svg{color:#987640;width:30px;height:30px;stroke-width:1.35}
+.tiles,.ranges,.gallery,.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 1.6vw}
+.six,.gallery{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tiles a{text-align:center}
+.tiles h3{margin-top:16px}
+.tiles .photo,.gallery .photo{transition:transform .75s}
+.tiles a:hover .photo,.gallery a:hover .photo{transform:scale(1.045)}
+.gallery{gap:6px}.gallery a{overflow:hidden}
+.story{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);align-items:stretch;margin:3vw 0}
+.story .photo{height:100%;min-height:400px;aspect-ratio:auto}
+.story>div{align-self:center;padding:7vw}
+.story h2,.editorial h2{margin:20px 0}
+.bridal{background:var(--color-deep);color:#ead1a1;text-align:center}
+.bridal div{order:-1;border:1px solid #b89a5e66;margin:22px;padding:5vw 2vw}
+.bridal h2{color:white;font-size:5vw;margin-bottom:35px}
+.bridal img,.editorial img{object-position:80% top}
+.occasion,.ranges{grid-template-columns:repeat(4,minmax(0,1fr))}
+.occasion a:nth-child(even),.exclusive a:nth-child(2){margin-top:4vw}
+.occasion .photo{border-radius:50% 50% 0 0/38% 38% 0 0}
+.ranges a{text-align:center;background:var(--paper);padding:28px 5px;outline:1px solid #ceb78e;outline-offset:-7px;color:#936d29}
+.ranges a:hover{background:var(--color-sand)}
+.exclusive{grid-template-columns:1fr 1.2fr 1fr}
+.quotes,.subscribe{text-align:center;background:var(--paper);padding:55px 5%}
+.quotes .swiper-slide{padding:60px 15%}
+.quotes h3{margin:18px auto;max-width:720px}
+.subscribe .line{max-width:450px;margin:auto}
+footer{background:var(--color-deep);color:#f6e9d7}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr 1.4fr;gap:3vw;padding:65px 0}
+.foot .logo{font-size:20px;color:#fff1d7;justify-content:flex-start}
+.foot strong{color:#eace91}
+.foot>div{min-width:0}
+.foot p{font-size:15px}
+.back{position:fixed;right:18px;bottom:25px;background:var(--wine);color:white;z-index:10;padding:10px;border-radius:50%}
+@keyframes appear{from{opacity:0;transform:translateY(-8px)}}
+@keyframes breathe{to{transform:scale(1.045);transform-origin:74% 30%}}
+@keyframes enter{from{transform:translateX(100%)}}
+@keyframes leftEnter{from{transform:translateX(-100%)}}
+@media(max-width:1000px){
+.desktop,.mainNav{display:none!important}.mobile{display:inline-flex}
+.mast>div{gap:18px}.mast{height:66px}
+.six,.gallery{grid-template-columns:repeat(3,1fr)}
+.assurances{padding:18px 2%}.assurances>div{font-size:13px;gap:7px}
+.assurances svg{width:23px}
+.foot{grid-template-columns:repeat(3,1fr);gap:30px}
+.hero .photo img{object-position:64% top}
+.campaign{margin-left:7%}.campaign h1{font-size:6.8vw}
+.campaign small{font-size:10px}
+.story>div{padding:5vw}
+}
+@media(max-width:740px){
+.announcement{font-size:11px;letter-spacing:.02em}
+.mast{height:62px;width:92%}.mast>div{gap:12px}.mast svg{width:20px}
+.mast .logo{font-size:clamp(12px,3.5vw,20px);gap:5px;letter-spacing:.02em}
+.mast img{width:28px}.mast sup{font-size:9px;width:14px;line-height:14px;right:-6px;top:-3px}
+.hero .swiper-slide{height:clamp(530px,138vw,720px);align-items:flex-end;background:#31130d}
+.hero .photo{height:80%}.hero .photo img{object-position:81% top}
+.hero .swiper-slide:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 28%,#30120a66 45%,#31130d 80%)}
+.campaign{z-index:1;width:100%;margin:0 0 53px;padding:0 4%}
+.campaign h1{font-size:clamp(48px,12vw,72px);margin:13px auto}
+.campaign p{font-size:15px;margin:10px auto 18px;max-width:310px}
+.campaign small{letter-spacing:.14em;gap:8px}
+.btn{padding:13px 19px;font-size:11px;min-height:46px;gap:10px}
+.hero .swiper-button-next,.hero .swiper-button-prev{top:42%;height:32px;width:32px;padding:9px}
+.assurances{display:grid;grid-template-columns:1fr 1fr;gap:16px 0}
+.assurances>div{width:100%;font-size:clamp(10px,2.95vw,14px);gap:6px}
+.assurances>div:nth-child(even){border:none}
+.assurances svg{width:20px;height:22px}
+.heading{gap:9px;font-size:clamp(29px,7.6vw,40px)}
+.heading:before,.heading:after{width:32px;flex-shrink:0}
+.tiles,.ranges,.exclusive{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.tiles h3,.ranges h3{font-size:22px;margin-top:8px}
+.exclusive a:first-child,.foot>div:first-child,.foot>div:last-child{grid-column:1/-1}
+.exclusive a:nth-child(2){margin:0}
+.story{grid-template-columns:1fr}.story>div{padding:36px 6%}.story .photo{min-height:290px}
+.bridal div{order:1}.bridal h2{font-size:44px}
+.foot{grid-template-columns:1fr 1fr;padding:40px 0}
+.foot>div:nth-child(4){grid-column:1/-1}
+.quotes h3{font-size:24px}
+body{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
