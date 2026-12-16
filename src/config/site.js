@@ -1,4 +1,4 @@
-export const brand={name:'PV Handlooms',logo:'/pv.svg',tagline:'Timeless Weaves. Timeless Elegance.',phone:'Phone pending',email:'Email pending',address:'Store address pending',hours:'Opening hours pending',whatsapp:null,social:{Instagram:null,Facebook:null}}
+export const brand={name:'Bhargava Handlooms',logo:'/bhargava.svg',tagline:'Timeless Weaves. Timeless Elegance.',phone:'Phone pending',email:'Email pending',address:'Store address pending',hours:'Opening hours pending',whatsapp:null,social:{Instagram:null,Facebook:null}}
 export const notices=['Complimentary Shipping Above ₹2,999','Explore Our Exclusive Wedding Collection','Discover the Beauty of Timeless Indian Weaves']
 export const promises=['Authentic Handloom Weaves','Secure Shopping','Pan India Delivery','Dedicated Customer Support']
 export const banners=[0,1,2].map(n=>'/images/banners/'+n+'.png')

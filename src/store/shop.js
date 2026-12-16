@@ -16,7 +16,7 @@ export const useShop=create(persist((set,get)=>({
  return true
  },
  add:(id,n=1)=>get().change(id,(get().bag[id]||0)+n)
-}),{name:'pv-demo-v1'}))
+}),{name:'bhargava-demo-v1'}))
 export const usePanel=create(set=>({panel:null,open:panel=>set({panel}),close:()=>set({panel:null})}))
 export function totals({bag,coupon}){
  const items=Object.entries(bag).map(([id,qty])=>({...products[id],qty}))

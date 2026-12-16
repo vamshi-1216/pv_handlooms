@@ -26,7 +26,7 @@ export default function App(){
  const {pathname,key}=useLocation(),type=useNavigationType(),{panel,close}=usePanel()
  useEffect(()=>{close()},[key,close])
  useEffect(()=>{
- document.title=(document.querySelector('main h1')?.innerText.replaceAll('\n',' ')||'Indian Sarees')+' | PV Handlooms'
+ document.title=(document.querySelector('main h1')?.innerText.replaceAll('\n',' ')||'Indian Sarees')+' | Bhargava Handlooms'
  history.scrollRestoration='manual'
  const frame=requestAnimationFrame(()=>window.scrollTo(0,type==='POP'?positions.get(key)||0:0))
  const record=()=>positions.set(key,window.scrollY)

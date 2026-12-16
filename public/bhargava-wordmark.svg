@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 64" role="img" aria-label="Bhargava Handlooms">
+  <rect width="64" height="64" rx="12" fill="#651D32"/>
+  <path d="M10 18h44M10 46h44" fill="none" stroke="#D8C49B" stroke-width="2" opacity=".7"/>
+  <path d="M13 22v20M51 22v20" fill="none" stroke="#D8C49B" stroke-width="2" opacity=".7"/>
+  <text x="32" y="43" fill="#D8C49B" font-family="Cinzel, Georgia, serif" font-size="31" font-weight="600" text-anchor="middle" letter-spacing="-1">BH</text>
+  <text x="78" y="43" fill="#651D32" font-family="Cinzel, Georgia, serif" font-size="29" letter-spacing="1.5" textLength="340" lengthAdjust="spacingAndGlyphs">BHARGAVA HANDLOOMS</text>
+</svg>

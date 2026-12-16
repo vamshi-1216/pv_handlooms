@@ -22,7 +22,7 @@ export function Bag({drawer=false}){
  if(!order.items.length)return <Empty title="Your bag is empty"/>
  return <div className={drawer?'stack':'split'}><div><Lines order={order} edit/></div>
  <div className="stack panel"><h3>Order summary</h3>
- {shop.coupon?<button className="under" onClick={()=>shop.save({coupon:false})}>Remove PV10 ×</button>:<form className="line" onSubmit={e=>{e.preventDefault();if(e.target.code.value.trim().toUpperCase()==='PV10'){shop.save({coupon:true});toast.success('10% discount applied')}else toast.error('Invalid code. Try PV10')}}><input name="code" aria-label="Coupon" required placeholder="Coupon code · Try PV10"/><button>Apply</button></form>}
+ {shop.coupon?<button className="under" onClick={()=>shop.save({coupon:false})}>Remove BH10 ×</button>:<form className="line" onSubmit={e=>{e.preventDefault();if(e.target.code.value.trim().toUpperCase()==='BH10'){shop.save({coupon:true});toast.success('10% discount applied')}else toast.error('Invalid code. Try BH10')}}><input name="code" aria-label="Coupon" required placeholder="Coupon code · Try BH10"/><button>Apply</button></form>}
  <Bill order={order}/><CTA to="/checkout" onClick={close}>Checkout</CTA>
  {drawer&&<Link className="under" to="/cart">View Bag</Link>}<Link className="under" to="/sarees">Continue Shopping</Link></div></div>
 }
@@ -32,7 +32,7 @@ export function Checkout(){
  const stages=['Shipping Address','Payment','Order Review','Confirmation']
  function next(i){set(i);window.scrollTo(0,0)}
  function place(){
- const id='PV'+Date.now().toString(36).toUpperCase(),date=Date.now()
+ const id='BH'+Date.now().toString(36).toUpperCase(),date=Date.now()
  shop.save({orders:[{...order,address,payment,id,date},...shop.orders],bag:{},coupon:false})
  go('/order-confirmation/'+id,{replace:true})
  }

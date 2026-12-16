@@ -45,7 +45,7 @@ export const products=prices.map((price,id)=>{
  return {id,name,slug:slug(name),category:'Sarees',weave:w,fabric:f,colour,occasion:o,price,originalPrice,discount:Math.round(100*(1-price/originalPrice)),
  collection:collections[[1,2,3,8,6,4][group]].title,images:[image,{...image,detail:true}],stock:id===29?0:3+id%5,rating:(4.5+id%5/10).toFixed(1),reviewCount:12+id*3%71,
  isNew:[0,8,12,19,24,31,4,9].includes(id),isBestSeller:[1,7,10,14,18,23,26,34].includes(id),
- sareeLength:'5.5 m',sareeWidth:'1.14 m',blousePiece:'Matching unstitched blouse piece, 80 cm',zariType:f==='Cotton'?'Fine woven border':'Gold-tone zari',SKU:'PV-'+(1001+id),
+ sareeLength:'5.5 m',sareeWidth:'1.14 m',blousePiece:'Matching unstitched blouse piece, 80 cm',zariType:f==='Cotton'?'Fine woven border':'Gold-tone zari',SKU:'BH-'+(1001+id),
  careInstructions:f==='Cotton'?'Hand wash separately in cold water and dry in shade.':'Dry clean only. Store folded in muslin, away from sunlight.',
  description:'A '+colour.toLowerCase()+' '+f.toLowerCase()+' drape with '+['temple-inspired borders','trailing floral motifs','graphic ikat patterns','a contrasting woven edge','a soft, luminous finish','delicate linear details'][group]+'. Pair with '+(group===5?'simple silver studs.':'antique gold earrings.')}}
 )

@@ -29,6 +29,6 @@ export default function Home(){
  <Block title="Shop by Price"><div className="ranges">{['Under ₹2,000','Under ₹5,000','Under ₹10,000','Luxury Weaves'].map((v,i)=><Link key={v} to={priceLink(i===3?'Above ₹10,000':v)}>✧<h3>{v}</h3></Link>)}</div></Block>
  <Heritage/><Block title="Exclusive Collections"><Tiles kind="exclusive" items={collections.slice(7)}/></Block>
  <Swiper {...carousel} className="quotes">{['The gold in the border caught the evening light beautifully.','I wore the cotton weave all day and loved how softly it fell.','A wedding silk I want to wear on every anniversary.'].map((v,i)=><SwiperSlide key={v}><small>Sample testimonials</small><h3>“{v}”</h3>{['Ananya','Divya','Ishita'][i]}</SwiperSlide>)}</Swiper>
- <Block title="The PV Handlooms Edit"><div className="gallery">{[17,6,33,11,22,15].map(id=><Link key={id} to={'/product/'+products[id].slug}><Photo image={id} alt={products[id].name}/></Link>)}</div></Block>
+ <Block title="The Bhargava Handlooms Edit"><div className="gallery">{[17,6,33,11,22,15].map(id=><Link key={id} to={'/product/'+products[id].slug}><Photo image={id} alt={products[id].name}/></Link>)}</div></Block>
  <section className="subscribe"><h2>Be Part of Our Story</h2><p>New weaves, collection previews and stories from the loom.</p><Newsletter/></section></>
 }
